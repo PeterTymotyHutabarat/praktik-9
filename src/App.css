@@ -1,0 +1,149 @@
+body {
+  background-color: #6a6c6e;     
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  padding: 30px 40px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 34px;
+  font-weight: bold;
+  color: #444;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Dark Mode Button */
+.mode-btn {
+  padding: 8px 20px;
+  border-radius: 25px;
+  background: rgb(41, 40, 40);
+  border: 1px solid #d0d7de;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.right-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cart-info {
+  font-size: 14px;
+  color: #555;
+}
+
+.login-status {
+  font-size: 14px;
+  color: #777;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.content {
+  width: 90%;
+  max-width: 1300px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.products-panel {
+  background: rgb(104, 102, 102);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e1e4e8;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.product-card {
+  border: 1px solid #aacaf1;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.product-card h3 {
+  color: #444;
+  margin-bottom: 5px;
+}
+
+.desc {
+  font-size: 13px;
+  color: #777;
+}
+
+.price {
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 8px 0;
+}
+
+.btn-blue {
+  background: #1a73e8;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* LOGIN BOX */
+.login-box {
+  background: rgb(78, 78, 78);
+  border: 1px solid #e1e4e8;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #ccc;
+  margin-top: 3px;
+  margin-bottom: 10px;
+}
+
+.demo {
+  margin-top: 12px;
+  background: #71e5fa;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ffeb99;
+}
+
+/* CART BOX */
+.cart-box {
+  background: rgb(176, 226, 40);
+  border: 1px solid #e1e4e8;
+  border-radius: 12px;
+  padding: 20px;
+}
